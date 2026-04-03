@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+openai
+faiss-cpu
+tiktoken
+pypdf
+langchain-groq
+sentence-transformers
